@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ltw\\Btt5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\controllers\\employeecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\controllers\\employeecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\data\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|d:\\ltw\\btt5\\btt5\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80A39EFA-03BE-441F-8816-3870483D1CB6}|Btt5\\Btt5.csproj|solutionrelative:btt5\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Btt5\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "Btt5\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T04:21:59.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "Btt5\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "Btt5\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T04:21:41.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Btt5\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "Btt5\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T04:21:21.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "Btt5\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "Btt5\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAIwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T04:20:50.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Btt5\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Btt5\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAIwB0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-25T04:19:47.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeController1.cs",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Controllers\\EmployeeController1.cs",
+              "RelativeDocumentMoniker": "Btt5\\Controllers\\EmployeeController1.cs",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Controllers\\EmployeeController1.cs",
+              "RelativeToolTip": "Btt5\\Controllers\\EmployeeController1.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAIwGsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T04:17:29.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "Btt5\\Data\\ApplicationDbContextFactory.cs",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Data\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "Btt5\\Data\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T02:15:29.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Btt5\\Models\\Employee.cs",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Models\\Employee.cs",
+              "RelativeToolTip": "Btt5\\Models\\Employee.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T01:42:02.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Btt5\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Btt5\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T01:41:02.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Program.cs",
+              "RelativeDocumentMoniker": "Btt5\\Program.cs",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Program.cs",
+              "RelativeToolTip": "Btt5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T02:04:22.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\appsettings.json",
+              "RelativeDocumentMoniker": "Btt5\\appsettings.json",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\appsettings.json",
+              "RelativeToolTip": "Btt5\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T02:06:51.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Ltw\\Btt5\\Btt5\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Btt5\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Ltw\\Btt5\\Btt5\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Btt5\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T01:47:46.572Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
